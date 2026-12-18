@@ -1,0 +1,19 @@
+5G Lab Health Check - 2026-09-12T15:48:03-04:00
+----------------------------------------
+[PASS] Open5GS core functions: 11/11
+[PASS] UERANSIM gNB is running
+[PASS] UERANSIM UEs: 2/2
+[PASS] Namespace ue1 exists
+[PASS] ue1 reaches the 5G gateway
+[PASS] ue1 reaches the internet
+[PASS] Namespace ue2 exists
+[PASS] ue2 reaches the 5G gateway
+[PASS] ue2 reaches the internet
+[PASS] iperf3 server is listening on TCP port 5201
+[PASS] SST 1 policy is active: 300 Mbit/s, 8 ms delay
+[PASS] SST 2 policy is active: 100 Mbit/s, 2 ms delay
+[PASS] Result file exists: benchmarks.csv
+[PASS] Result file exists: repeated_tests.csv
+----------------------------------------
+Summary: 14 passed, 0 failed
+OVERALL STATUS: HEALTHY
